@@ -69,3 +69,9 @@ URxvt*depth: 32
 
 ! github.com/tobiashort/alttab
 *framecolor: {color4}
+
+!dmenu
+dmenu.background: {background}
+dmenu.foreground: {foreground}
+dmenu.selbackground: {color4}
+dmenu.selforeground: {background}
